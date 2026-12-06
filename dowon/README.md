@@ -1,4 +1,4 @@
-# Face Beauty Filter 📸
+# Face Beauty Filter
 
 사진을 업로드하면 **피부 보정, 눈 키우기, 턱선 다듬기**를 자동으로 해주는 얼굴 보정 프로그램입니다.
 OpenCV로 얼굴을 찾아 피부를 매끈하게 하고, MediaPipe로 눈과 턱선 위치를 찾아 해당 부분만 자연스럽게 변형합니다.
